@@ -1,1 +1,1 @@
-[Beispiel](Beispiel)
+[Test](Test)
