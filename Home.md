@@ -1,1 +1,1 @@
-Dies ist ein [[Beispiel|]].
+Dies ist ein [[Beispiel|]]. [Beispiel](Beispiel)
